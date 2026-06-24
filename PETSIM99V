@@ -1191,7 +1191,7 @@ task.spawn(function()
 			end
 		else
 			serverHop("No Best Egg in this server. hopping...")
-			task.wait(5)
+			task.wait(0.1)
 		end
 	end
 end)
